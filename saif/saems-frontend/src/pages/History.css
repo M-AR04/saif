@@ -1,0 +1,21 @@
+.history-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.history-card {
+  background: white;
+}
+
+.loading, .no-records {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  padding: 40px 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}

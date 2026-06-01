@@ -1,0 +1,44 @@
+.manage-leaves-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.manage-leaves-card {
+  background: white;
+}
+
+.emp-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.reason-cell {
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.sm-btn {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+}
+
+.loading, .no-records {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  padding: 40px 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}

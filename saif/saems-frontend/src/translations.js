@@ -1,0 +1,222 @@
+const translations = {
+  en: {
+    // Sidebar
+    dashboard: '📊 Dashboard',
+    attendance: '📍 Attendance',
+    history: '📋 History',
+    leaveRequests: '📝 Leave Requests',
+    manageLeaves: '✅ Manage Leaves',
+    employees: '👥 Employees',
+    reports: '📈 Reports',
+    settings: '⚙️ Settings',
+    logout: 'Logout',
+    employee: 'Employee',
+    manager: 'Manager',
+    hrAdmin: 'HR Admin',
+    
+    // Login / Register
+    welcomeBack: 'Welcome Back',
+    signInToAccount: 'Sign in to your SAEMS account',
+    email: 'Email',
+    password: 'Password',
+    signIn: 'Sign In',
+    dontHaveAccount: "Don't have an account?",
+    registerHere: 'Register here',
+    register: 'Register',
+    createAccount: 'Create SAEMS Account',
+    firstName: 'First Name',
+    lastName: 'Last Name',
+    alreadyHaveAccount: 'Already have an account?',
+    loginHere: 'Login here',
+    
+    // Dashboard
+    welcome: 'Welcome back',
+    summary: 'Here is your attendance summary for this month.',
+    presentDays: 'Present Days',
+    lateDays: 'Late Days',
+    pendingLeaves: 'Pending Leaves',
+    workingHours: 'Working Hours',
+    quickActions: 'Quick Actions',
+    recordAttendanceBtn: '📍 Record Attendance (Check In/Out)',
+    submitLeaveBtn: '📝 Submit Leave Request',
+    viewHistoryBtn: '📋 View History Logs',
+    loading: 'Loading...',
+
+    // Attendance
+    smartAttendance: '📍 Smart Attendance Verification',
+    cameraStatus: 'Camera Status',
+    online: 'Online',
+    offline: 'Offline',
+    verificationSteps: 'Verification Steps',
+    attendanceHelpText: 'To record your attendance, the system verifies your real-time GPS coordinates and matches your face using artificial intelligence.',
+    registerFaceBtn: '👤 Register My Face Descriptor',
+    clockInBtn: '📥 Clock In (Verify & Record)',
+    clockOutBtn: '📤 Clock Out (Verify & Record)',
+    deviceGps: '📡 Device Geolocation Info:',
+    latitude: 'Latitude',
+    longitude: 'Longitude',
+
+    // Leaves
+    leaveManagement: '📝 Leave Management',
+    requestNewLeave: 'Request New Leave',
+    leaveType: 'Leave Type',
+    annualLeave: 'Annual Leave',
+    sickLeave: 'Sick Leave',
+    unpaidLeave: 'Unpaid Leave',
+    startDate: 'Start Date',
+    endDate: 'End Date',
+    reason: 'Reason',
+    explainReason: 'Explain the reason for your request...',
+    submitRequest: 'Submit Request',
+    myLeaveHistory: 'My Leave History',
+    noLeaves: 'No leave requests submitted yet.',
+    type: 'Type',
+    status: 'Status',
+    
+    // Manage Leaves
+    pendingLeaveRequests: '✅ Pending Leave Requests',
+    noPendingLeaves: 'No pending leave requests found.',
+    employeeCol: 'Employee',
+    actions: 'Actions',
+    approve: 'Approve',
+    reject: 'Reject',
+
+    // Employees
+    employeeRecords: '👥 Employee Records',
+    noEmployees: 'No employee records found.',
+    id: 'ID',
+    name: 'Name',
+    role: 'Role',
+    department: 'Department',
+    shift: 'Shift',
+    dateJoined: 'Date Joined',
+
+    // Reports
+    attendanceReports: '📈 Attendance Analysis Reports',
+    attendanceRatio: 'Attendance Ratio',
+    weeklyTurnout: 'Weekly Turnout Rate',
+    detailedLogs: 'Detailed Records Logs',
+    checkIn: 'Check In',
+    checkOut: 'Check Out',
+
+    // Settings
+    hrSettings: '⚙️ HR System Settings',
+    geofenceConfig: '📍 Geofence Configuration',
+    geofenceHelpText: 'Configure the central coordinate coordinates of the company building and the allowable radius in meters within which employees are permitted to clock in.',
+    officeLat: 'Office Latitude',
+    officeLng: 'Office Longitude',
+    allowedRadius: 'Allowed Radius (meters)',
+    saveConfig: 'Save Geofence Configurations'
+  },
+  ar: {
+    // Sidebar
+    dashboard: '📊 لوحة التحكم',
+    attendance: '📍 تسجيل الحضور',
+    history: '📋 سجل الحركات',
+    leaveRequests: '📝 طلبات الإجازة',
+    manageLeaves: '✅ إدارة الإجازات',
+    employees: '👥 الموظفين',
+    reports: '📈 التقارير',
+    settings: '⚙️ الإعدادات',
+    logout: 'تسجيل الخروج',
+    employee: 'موظف',
+    manager: 'مدير',
+    hrAdmin: 'مسؤول الموارد البشرية',
+
+    // Login / Register
+    welcomeBack: 'مرحباً بعودتك',
+    signInToAccount: 'سجل الدخول لحساب SAEMS الخاص بك',
+    email: 'البريد الإلكتروني',
+    password: 'كلمة المرور',
+    signIn: 'تسجيل الدخول',
+    dontHaveAccount: 'ليس لديك حساب؟',
+    registerHere: 'سجل هنا',
+    register: 'تسجيل حساب جديد',
+    createAccount: 'إنشاء حساب في نظام SAEMS',
+    firstName: 'الاسم الأول',
+    lastName: 'اسم العائلة',
+    alreadyHaveAccount: 'لديك حساب بالفعل؟',
+    loginHere: 'سجل دخولك هنا',
+
+    // Dashboard
+    welcome: 'مرحباً بعودتك',
+    summary: 'إليك ملخص حضورك وانصرافك لهذا الشهر.',
+    presentDays: 'أيام الحضور',
+    lateDays: 'أيام التأخر',
+    pendingLeaves: 'إجازات معلقة',
+    workingHours: 'ساعات العمل',
+    quickActions: 'إجراءات سريعة',
+    recordAttendanceBtn: '📍 تسجيل الحضور والانصراف',
+    submitLeaveBtn: '📝 تقديم طلب إجازة',
+    viewHistoryBtn: '📋 عرض سجل الحضور والغياب',
+    loading: 'جاري التحميل...',
+
+    // Attendance
+    smartAttendance: '📍 التحقق الذكي للحضور والانصراف',
+    cameraStatus: 'حالة الكاميرا',
+    online: 'متصلة',
+    offline: 'منقطعة',
+    verificationSteps: 'خطوات التحقق من الهوية',
+    attendanceHelpText: 'لتسجيل حضورك، يقوم النظام بالتحقق من موقعك الجغرافي الفعلي (GPS) ومطابقة بصمة وجهك باستخدام الذكاء الاصطناعي.',
+    registerFaceBtn: '👤 تسجيل بصمة وجهي',
+    clockInBtn: '📥 تسجيل الدخول (حضور)',
+    clockOutBtn: '📤 تسجيل الخروج (انصراف)',
+    deviceGps: '📡 معلومات الموقع الجغرافي للجهاز:',
+    latitude: 'خطي العرض (Latitude)',
+    longitude: 'خطي الطول (Longitude)',
+
+    // Leaves
+    leaveManagement: '📝 إدارة الإجازات',
+    requestNewLeave: 'تقديم طلب إجازة جديد',
+    leaveType: 'نوع الإجازة',
+    annualLeave: 'إجازة سنوية',
+    sickLeave: 'إجازة مرضية',
+    unpaidLeave: 'إجازة بلا راتب',
+    startDate: 'تاريخ البدء',
+    endDate: 'تاريخ الانتهاء',
+    reason: 'السبب',
+    explainReason: 'اشرح سبب تقديم الطلب...',
+    submitRequest: 'تقديم الطلب',
+    myLeaveHistory: 'سجل إجازاتي السابقة',
+    noLeaves: 'لم يتم تقديم أي طلبات إجازة بعد.',
+    type: 'النوع',
+    status: 'الحالة',
+
+    // Manage Leaves
+    pendingLeaveRequests: '✅ طلبات الإجازة المعلقة',
+    noPendingLeaves: 'لا توجد طلبات إجازة معلقة.',
+    employeeCol: 'الموظف',
+    actions: 'الإجراءات',
+    approve: 'موافقة',
+    reject: 'رفض',
+
+    // Employees
+    employeeRecords: '👥 سجلات الموظفين',
+    noEmployees: 'لم يتم العثور على سجلات موظفين.',
+    id: 'الرقم الوظيفي',
+    name: 'الاسم',
+    role: 'الصلاحية',
+    department: 'القسم',
+    shift: 'الوردية',
+    dateJoined: 'تاريخ الانضمام',
+
+    // Reports
+    attendanceReports: '📈 تقارير تحليل الحضور',
+    attendanceRatio: 'نسبة الحضور والغياب',
+    weeklyTurnout: 'معدل الحضور الأسبوعي',
+    detailedLogs: 'سجلات الحركات المفصلة',
+    checkIn: 'ساعة الحضور',
+    checkOut: 'ساعة الانصراف',
+
+    // Settings
+    hrSettings: '⚙️ إعدادات نظام الموارد البشرية',
+    geofenceConfig: '📍 إعداد النطاق الجغرافي للشركة',
+    geofenceHelpText: 'قم بتحديد خطوط العرض والطول لمركز مبنى الشركة والمسافة المسموحة بالمتر التي يُسمح للموظف بالتحضير ضمنها.',
+    officeLat: 'خط عرض مقر الشركة',
+    officeLng: 'خط طول مقر الشركة',
+    allowedRadius: 'المسافة المسموحة (بالمتر)',
+    saveConfig: 'حفظ إعدادات النطاق الجغرافي'
+  }
+};
+
+export default translations;

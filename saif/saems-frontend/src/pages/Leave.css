@@ -1,0 +1,61 @@
+.leave-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.leave-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .leave-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-card h2, .history-card h2 {
+  font-size: 18px;
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.leave-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.submit-btn {
+  margin-top: 10px;
+  width: 100%;
+}
+
+.no-records {
+  color: #718096;
+  font-size: 14px;
+  text-align: center;
+  padding: 30px 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}

@@ -1,0 +1,36 @@
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+}
+
+.settings-card {
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.settings-card h2 {
+  font-size: 18px;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.help-text {
+  color: #718096;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.save-btn {
+  margin-top: 10px;
+  width: 100%;
+}

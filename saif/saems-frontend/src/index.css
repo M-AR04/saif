@@ -1,0 +1,217 @@
+/* =======================================================
+   SAEMS - Global CSS Variables (Light & Dark Mode Support)
+   ======================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Light Theme Colors */
+  --bg-color: #f0f2f5;
+  --text-color: #2d3748;
+  --card-bg: #ffffff;
+  --border-color: #e2e8f0;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+  
+  --primary-color: #00c2ee;
+  --primary-text: #1a1a2e;
+  --primary-hover: #00a8cf;
+  
+  --success-color: #48bb78;
+  --success-bg: #f0fff4;
+  --success-text: #2f855a;
+  
+  --danger-color: #f56565;
+  --danger-bg: #fff5f5;
+  --danger-text: #c53030;
+  
+  --warning-color: #ed8936;
+  --warning-bg: #fffaf0;
+  --warning-text: #c05621;
+  
+  --info-bg: #ebf8ff;
+  --info-text: #2b6cb0;
+  --info-border: #3182ce;
+}
+
+body.dark-theme {
+  /* Dark Theme Colors */
+  --bg-color: #0f172a;
+  --text-color: #f1f5f9;
+  --card-bg: #1e293b;
+  --border-color: #334155;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  
+  --info-bg: #1e293b;
+  --info-text: #38bdf8;
+  --info-border: #0284c7;
+
+  --success-bg: #1e293b;
+  --success-text: #4ade80;
+
+  --danger-bg: #1e293b;
+  --danger-text: #f87171;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Global card style */
+.card {
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px var(--shadow-color), 0 2px 4px -1px var(--shadow-color);
+  border: 1px solid var(--border-color);
+}
+
+/* Page title */
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  color: var(--text-color);
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px var(--shadow-color);
+  border: 1px solid var(--border-color);
+}
+
+thead {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #fff;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: inherit; /* Supports RTL alignment automatically! */
+  font-size: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+body.dark-theme tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+tbody tr:hover {
+  background-color: rgba(0, 194, 238, 0.05);
+}
+
+/* Status Badges */
+.status-present, .status-approved { color: #48bb78; font-weight: 600; }
+.status-late, .status-rejected { color: #f56565; font-weight: 600; }
+.status-absent { color: #94a3b8; font-weight: 600; }
+.status-pending { color: #ed8936; font-weight: 600; }
+
+/* Buttons */
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--primary-text);
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-hover);
+}
+
+.btn-success {
+  background-color: var(--success-color);
+  color: #fff;
+}
+
+.btn-success:hover {
+  background-color: #38a169;
+}
+
+.btn-danger {
+  background-color: var(--danger-color);
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #e53e3e;
+}
+
+/* Form Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+/* Message boxes */
+.message-success {
+  background-color: var(--success-bg);
+  color: var(--success-text);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.message-error {
+  background-color: var(--danger-bg);
+  color: var(--danger-text);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.message-info {
+  background-color: var(--info-bg);
+  color: var(--info-text);
+  border: 1px solid var(--info-border);
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}

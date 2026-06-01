@@ -1,0 +1,147 @@
+.attendance-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.attendance-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .attendance-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Webcam Container styling */
+.webcam-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4/3;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1a1a2e;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.webcam-feed {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scaleX(-1); /* Mirror camera feed for natural interaction */
+}
+
+.webcam-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.webcam-status {
+  margin-top: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.active-dot {
+  color: #48bb78;
+  font-weight: bold;
+}
+
+.inactive-dot {
+  color: #e53e3e;
+  font-weight: bold;
+}
+
+/* Control Card styling */
+.control-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.control-card h2 {
+  font-size: 20px;
+  color: #2d3748;
+}
+
+.help-text {
+  color: #718096;
+  font-size: 14px;
+}
+
+/* Message boxes customization */
+.message-box {
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 14px;
+  border-left: 5px solid;
+}
+
+.message-box.message-info {
+  background: #ebf8ff;
+  color: #2b6cb0;
+  border-color: #3182ce;
+}
+
+.message-box.message-success {
+  background: #f0fff4;
+  color: #2f855a;
+  border-color: #38a169;
+}
+
+.message-box.message-error {
+  background: #fff5f5;
+  color: #c53030;
+  border-color: #e53e3e;
+}
+
+/* Action buttons styling */
+.attendance-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.large-btn {
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+}
+
+.gps-debug {
+  background: #f7fafc;
+  border: 1px solid #e2e8f0;
+  margin-top: 20px;
+  padding: 15px;
+}
+
+.gps-debug h4 {
+  margin-bottom: 8px;
+  color: #4a5568;
+}
+
+.gps-debug p {
+  font-size: 13px;
+  font-family: monospace;
+  color: #4a5568;
+  margin: 4px 0;
+}

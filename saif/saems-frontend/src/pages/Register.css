@@ -1,0 +1,144 @@
+/* ===== Register Page Styles ===== */
+
+/* Full-screen gradient background */
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 20px;
+}
+
+/* White centered card */
+.register-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 460px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+/* Page title */
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #1a1a2e;
+  font-size: 28px;
+}
+
+/* Subtitle text */
+.register-card .subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+/* Row for first name and last name side by side */
+.name-row {
+  display: flex;
+  gap: 15px;
+}
+
+/* Each field in the name row takes equal space */
+.name-row .form-group {
+  flex: 1;
+}
+
+/* Each form field group */
+.register-card .form-group {
+  margin-bottom: 20px;
+}
+
+/* Labels */
+.register-card .form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Input fields */
+.register-card .form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+  outline: none;
+}
+
+/* Input focus state - accent color border */
+.register-card .form-group input:focus {
+  border-color: #00d4ff;
+}
+
+/* Error message box */
+.register-card .error-message {
+  background: #ffe0e0;
+  color: #d32f2f;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Success message box */
+.register-card .success-message {
+  background: #e0ffe0;
+  color: #2e7d32;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* Submit button */
+.register-btn {
+  width: 100%;
+  padding: 13px;
+  background: #00d4ff;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+/* Button hover effect */
+.register-btn:hover {
+  background: #00b8d9;
+}
+
+/* Button disabled state while loading */
+.register-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Link to login page */
+.register-card .link-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.register-card .link-text a {
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-card .link-text a:hover {
+  text-decoration: underline;
+}

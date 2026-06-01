@@ -1,0 +1,26 @@
+.employees-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.employees-card {
+  background: white;
+}
+
+.emp-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.loading, .no-records {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  padding: 40px 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}

@@ -1,0 +1,49 @@
+.reports-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 900px) {
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.chart-card h3, .table-card h3 {
+  font-size: 18px;
+  color: #2d3748;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.chart-wrapper {
+  position: relative;
+  width: 100%;
+  max-height: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.emp-name {
+  font-weight: 600;
+  color: #2d3748;
+}
+
+.loading {
+  text-align: center;
+  color: #718096;
+  font-size: 14px;
+  padding: 50px 0;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
