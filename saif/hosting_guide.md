@@ -40,30 +40,25 @@ Render allows you to host Node.js servers for free.
 ---
 
 ## 🖥️ Step 3: Configure Frontend to Connect to Render
-Before deploying the React frontend, we need to update the API helper to connect to your live Render backend instead of localhost.
-1. Open `saems-frontend/src/api.js`.
-2. Change the `baseURL` from `http://localhost:5000/api` to your Render backend URL:
-   ```javascript
-   const API = axios.create({
-     baseURL: 'https://YOUR_BACKEND_NAME.onrender.com/api'
-   });
-   ```
-3. Commit and push the changes to GitHub:
-   ```bash
-   git add .
-   git commit -m "update backend url for hosting"
-   git push
-   ```
+Instead of hardcoding your backend URL, we've updated the API helper to dynamically load your Render backend URL from an environment variable (`VITE_API_BASE_URL`). This means you don't need to change any source files manually!
+
+To configure the API URL:
+1. Open your Vercel Dashboard for your project.
+2. Go to **Settings** -> **Environment Variables**.
+3. Add a new environment variable:
+   - **Key:** `VITE_API_BASE_URL`
+   - **Value:** `https://YOUR_BACKEND_NAME.onrender.com/api` (replace with your Render backend URL)
+4. Click **Save**.
 
 ---
 
 ## 🚀 Step 4: Deploy the Frontend on Vercel
+We have added a root-level `vercel.json` and `package.json` to the project. This means Vercel will automatically build the `saems-frontend` project and serve it, even if you keep the default root directory setting.
+
 1. Go to **[vercel.com](https://vercel.com)** and sign up using your GitHub account.
 2. Click **Add New...** -> **Project**.
-3. Select your `saems-project` repository.
-4. Configure the settings:
-   - **Framework Preset:** Vite
-   - **Root Directory:** `saems-frontend`
+3. Select your repository.
+4. Under the configuration options, you can leave everything as default (or explicitly configure the **Environment Variables** tab with `VITE_API_BASE_URL` before deploying).
 5. Click **Deploy**. Vercel will build your React application in less than a minute and give you a public URL (e.g., `https://saems-frontend.vercel.app`).
 
 ---

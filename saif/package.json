@@ -1,0 +1,8 @@
+{
+  "name": "saems-project-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm install --prefix saems-frontend && npm run build --prefix saems-frontend"
+  }
+}
