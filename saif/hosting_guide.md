@@ -53,12 +53,13 @@ To configure the API URL:
 ---
 
 ## 🚀 Step 4: Deploy the Frontend on Vercel
-We have added a root-level `vercel.json` and `package.json` to the project. This means Vercel will automatically build the `saems-frontend` project and serve it, even if you keep the default root directory setting.
+Since your project is nested inside the `saif` subfolder, you must configure Vercel to build from the correct directory:
 
 1. Go to **[vercel.com](https://vercel.com)** and sign up using your GitHub account.
 2. Click **Add New...** -> **Project**.
 3. Select your repository.
-4. Under the configuration options, you can leave everything as default (or explicitly configure the **Environment Variables** tab with `VITE_API_BASE_URL` before deploying).
+4. Under **Configure Project**, edit the **Root Directory** field and set it to:
+   `saif/saems-frontend`
 5. Click **Deploy**. Vercel will build your React application in less than a minute and give you a public URL (e.g., `https://saems-frontend.vercel.app`).
 
 ---
