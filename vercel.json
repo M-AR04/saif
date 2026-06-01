@@ -1,6 +1,6 @@
 {
   "buildCommand": "npm run build",
-  "outputDirectory": "saems-frontend/dist",
+  "outputDirectory": "saif/saems-frontend/dist",
   "cleanUrls": true,
   "rewrites": [
     {
