@@ -50,7 +50,9 @@ html[dir="rtl"] .sidebar {
 }
 
 .sidebar-link {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 12px;
   padding: 12px 24px;
   color: #ccc;
   text-decoration: none;
@@ -81,6 +83,10 @@ html[dir="rtl"] .sidebar-link.active {
   border-right: 3px solid #00c2ee;
 }
 
+.sidebar-icon {
+  flex-shrink: 0;
+}
+
 /* Theme and Language Controls Section */
 .sidebar-controls {
   padding: 12px 20px;
@@ -91,6 +97,10 @@ html[dir="rtl"] .sidebar-link.active {
 }
 
 .control-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   width: 100%;
   padding: 8px 12px;
   background: rgba(255, 255, 255, 0.08);
@@ -101,7 +111,6 @@ html[dir="rtl"] .sidebar-link.active {
   font-size: 13px;
   font-weight: 500;
   transition: all 0.2s;
-  text-align: center;
 }
 
 .control-btn:hover {
@@ -111,16 +120,30 @@ html[dir="rtl"] .sidebar-link.active {
 .sidebar-footer {
   padding: 16px 20px;
   border-top: 1px solid rgba(255,255,255,0.1);
-  text-align: center;
 }
 
-.sidebar-footer p {
-  margin: 0 0 10px;
-  font-size: 13px;
+.user-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
   color: #ccc;
 }
 
+.user-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 150px;
+}
+
 .logout-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   width: 100%;
   padding: 10px;
   background: #f56565;
@@ -130,6 +153,7 @@ html[dir="rtl"] .sidebar-link.active {
   cursor: pointer;
   font-size: 14px;
   font-weight: 500;
+  transition: all 0.2s;
 }
 
 .logout-btn:hover {

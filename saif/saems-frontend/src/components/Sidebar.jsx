@@ -1,6 +1,21 @@
 import { useAuth } from '../context/AuthContext';
 import { useNavigate, Link, useLocation } from 'react-router-dom';
 import translations from '../translations';
+import { 
+  LayoutDashboard, 
+  Camera, 
+  History as HistoryIcon, 
+  FileText, 
+  ClipboardList, 
+  Users, 
+  BarChart2, 
+  Settings as SettingsIcon, 
+  Globe, 
+  Moon, 
+  Sun, 
+  User, 
+  LogOut 
+} from 'lucide-react';
 import './Sidebar.css';
 
 const Sidebar = () => {
@@ -20,32 +35,28 @@ const Sidebar = () => {
     navigate('/login');
   };
 
-  // Generate dynamic links and translate them based on role and URL path mappings
   const getMenuItems = () => {
     const isAdmin = user?.role_id === 2 || user?.role_id === 3;
     const prefix = isAdmin ? '/admin' : '/agent';
 
     const menu = [];
 
-    // Dashboard, Attendance, History, and Leave are available to everyone under their relative prefix
     menu.push(
-      { path: `${prefix}/dashboard`, label: t.dashboard },
-      { path: `${prefix}/attendance`, label: t.attendance },
-      { path: `${prefix}/history`, label: t.history },
-      { path: `${prefix}/leave`, label: t.leaveRequests }
+      { path: `${prefix}/dashboard`, label: t.dashboard, icon: LayoutDashboard },
+      { path: `${prefix}/attendance`, label: t.attendance, icon: Camera },
+      { path: `${prefix}/history`, label: t.history, icon: HistoryIcon },
+      { path: `${prefix}/leave`, label: t.leaveRequests, icon: FileText }
     );
 
-    // Manager / HR Admin actions
     if (user?.role_id === 2 || user?.role_id === 3) {
-      menu.push({ path: '/admin/manage-leaves', label: t.manageLeaves });
+      menu.push({ path: '/admin/manage-leaves', label: t.manageLeaves, icon: ClipboardList });
     }
 
-    // HR Admin specific actions
     if (user?.role_id === 3) {
       menu.push(
-        { path: '/admin/employees', label: t.employees },
-        { path: '/admin/reports', label: t.reports },
-        { path: '/admin/settings', label: t.settings }
+        { path: '/admin/employees', label: t.employees, icon: Users },
+        { path: '/admin/reports', label: t.reports, icon: BarChart2 },
+        { path: '/admin/settings', label: t.settings, icon: SettingsIcon }
       );
     }
 
@@ -67,30 +78,40 @@ const Sidebar = () => {
       </div>
 
       <nav className="sidebar-nav">
-        {getMenuItems().map((item) => (
-          <Link
-            key={item.path}
-            to={item.path}
-            className={`sidebar-link ${location.pathname === item.path ? 'active' : ''}`}
-          >
-            {item.label}
-          </Link>
-        ))}
+        {getMenuItems().map((item) => {
+          const Icon = item.icon;
+          return (
+            <Link
+              key={item.path}
+              to={item.path}
+              className={`sidebar-link ${location.pathname === item.path ? 'active' : ''}`}
+            >
+              <Icon size={18} className="sidebar-icon" />
+              <span>{item.label}</span>
+            </Link>
+          );
+        })}
       </nav>
 
       <div className="sidebar-controls">
         <button onClick={toggleLanguage} className="control-btn toggle-lang-btn">
-          🌐 {lang === 'en' ? 'العربية' : 'English'}
+          <Globe size={16} />
+          <span>{lang === 'en' ? 'العربية' : 'English'}</span>
         </button>
         <button onClick={toggleTheme} className="control-btn toggle-theme-btn">
-          {theme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode'}
+          {theme === 'light' ? <Moon size={16} /> : <Sun size={16} />}
+          <span>{theme === 'light' ? 'Dark Mode' : 'Light Mode'}</span>
         </button>
       </div>
 
       <div className="sidebar-footer">
-        <p>👤 {user?.name}</p>
+        <div className="user-info">
+          <User size={18} className="user-icon" />
+          <span className="user-name">{user?.name}</span>
+        </div>
         <button onClick={handleLogout} className="logout-btn">
-          {t.logout}
+          <LogOut size={16} />
+          <span>{t.logout}</span>
         </button>
       </div>
     </div>
