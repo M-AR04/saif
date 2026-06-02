@@ -1,8 +1,0 @@
-{
-  "name": "saems-project-absolute-root",
-  "version": "1.0.0",
-  "private": true,
-  "scripts": {
-    "build": "npm install --prefix saif/saems-frontend && npm run build --prefix saif/saems-frontend"
-  }
-}
