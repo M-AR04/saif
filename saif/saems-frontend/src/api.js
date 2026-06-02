@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-// Automatically detect base URL: use localhost:5000 locally, and the Render backend URL in production
+// Automatically detect base URL: use localhost:5000 locally, and relative path /api in production on Vercel
 const getBaseURL = () => {
   if (typeof window !== 'undefined') {
     const hostname = window.location.hostname;
@@ -8,7 +8,7 @@ const getBaseURL = () => {
       return 'http://localhost:5000/api';
     }
   }
-  return 'https://saif-p1rd.onrender.com/api';
+  return '/api';
 };
 
 // Create an axios instance with the backend base URL

@@ -3,14 +3,28 @@ const path = require('path');
 const fs = require('fs');
 
 // Path to SQLite database file
-const dbPath = path.join(__dirname, '..', 'database.sqlite');
-const dbExists = fs.existsSync(dbPath);
+let dbPath = path.join(__dirname, '..', 'database.sqlite');
+
+// On Vercel (or serverless environments), we copy the database to /tmp so we can write to it!
+if (process.env.VERCEL) {
+    const tmpDbPath = path.join('/tmp', 'database.sqlite');
+    // If the database doesn't exist in /tmp, copy it from the bundled folder
+    if (!fs.existsSync(tmpDbPath)) {
+        try {
+            fs.copyFileSync(dbPath, tmpDbPath);
+            console.log('Successfully copied SQLite database to /tmp for writing');
+        } catch (e) {
+            console.error('Failed to copy SQLite database to /tmp:', e);
+        }
+    }
+    dbPath = tmpDbPath;
+}
 
 const db = new sqlite3.Database(dbPath, (err) => {
     if (err) {
         console.error('Error opening SQLite database:', err);
     } else {
-        console.log('Successfully connected to SQLite local database file');
+        console.log('Successfully connected to SQLite database at:', dbPath);
     }
 });
 
